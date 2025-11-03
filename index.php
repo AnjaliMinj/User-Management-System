@@ -41,7 +41,10 @@
                 </form>
             </td>
         </tr>
-        <?php } ?>
+    <?php } ?>
     </table>
+     <a href="logout.php" class="btn" >Logout</a>
+
+    
 </body>
 </html>
